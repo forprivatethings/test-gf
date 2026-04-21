@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>BABY</title>
+</head>
+<body>
+    <div class="container">
+    <h2>I LOVE YOU LOTS MAMAS 🖤🖤</h2>
+    <p class="short">I made this little thing just for you</p>
+    
+    <div class="images">
+        <img src="images/baby1.jpg" alt="US">
+        <img src="images/baby2.jpg" alt="US again">
+        <img src="images/baby3.jpg" alt="again">
+        <p id="message"></p>
+    </div>
+    
+    <br>
+    
+    <img src="images/click.webp" alt="Click me" class="click-img" onclick="showMessage()">
+    <h2 class="click-me">CLICK THE IMAGE STINKY 😘 ↑</h2>
+
+
+    </div>
+
+ <script>
+    const messages = [
+        "I love the way you make me laugh",
+        "I love your smile",
+        "I love the look in your eyes when you see me",
+        "I love your weirdness",
+        "cuddling you is the best thing ever"
+    ];
+
+    let lastIndex = -1;
+
+    function showMessage() {
+        let randomIndex;
+
+        do {
+            randomIndex = Math.floor(Math.random() * messages.length);
+        } while (randomIndex === lastIndex);
+
+        lastIndex = randomIndex;
+
+        document.getElementById("message").textContent =
+            messages[randomIndex];
+    }
+</script>
+
+    
+</body>
+</html>
